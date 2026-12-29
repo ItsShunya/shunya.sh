@@ -19,7 +19,6 @@ title = "Shunya"
   headline = "Embedded Software Engineer @ INBRAIN"
   bio = "Embedded Software Engineer @ INBRAIN"
   links = [
-    { x-twitter = "https://x.com/itsshunya" },
     { github = "https://github.com/itsshunya" },
     { linkedin = "https://linkedin.com/in/victorluquemartinez" },
     { email = "mailto:luque.viictor@gmail.com" },

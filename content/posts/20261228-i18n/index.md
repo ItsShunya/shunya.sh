@@ -1,6 +1,6 @@
 ---
 title: "i18n and l10n, what is the difference?"
-date: 2026-12-29T14:00:00+01:00
+date: 2026-12-28
 draft: false
 description: "The difference between i18n, l10n, t9n and g11n in software development, with small examples."
 tags: ["i18n", "l10n", "t9n", "g11n"]
